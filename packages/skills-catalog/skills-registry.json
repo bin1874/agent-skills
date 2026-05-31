@@ -163,6 +163,18 @@
       "contentHash": "959d64baef88617c3cd3273250de4eef5e0954d627a2c01708b23fd0f6e0f050"
     },
     {
+      "name": "before-you-build",
+      "description": "Pressure-test a product idea, landing page, MVP, or major feature before implementation. Use when the user says \"I want to build this\", \"create a landing page\", \"ship an MVP\", \"add this feature\", or asks whether an idea is worth building. Do NOT use for writing code, choosing a tech stack, implementation planning, or generic project management after the build decision is already made.",
+      "category": "decision-making",
+      "path": "(decision-making)/before-you-build",
+      "files": [
+        "SKILL.md"
+      ],
+      "author": "https://github.com/bin1874/before-you-build-skill",
+      "version": "1.0.0",
+      "contentHash": "ebd2b3c66eb1be3ccbb13a7b959736425a81f9fb23eadde38adcd6bda50b093e"
+    },
+    {
       "name": "best-practices",
       "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\". Do NOT use for accessibility (use web-accessibility), SEO (use seo), performance (use core-web-vitals), or comprehensive multi-area audits (use web-quality-audit).",
       "category": "quality",
